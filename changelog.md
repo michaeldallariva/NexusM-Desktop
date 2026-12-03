@@ -1,0 +1,110 @@
+# NexusM Desktop Client Changelog
+
+- **Version:** 0.9.0 (previous release: 0.8.0)
+- **Work done:** 2 and 3 December 2026
+- **Platforms:** Windows, Linux, macOS
+
+## Highlights
+
+- Ebooks and comics now open inside the app, online and offline.
+- Ebooks and comics can be downloaded.
+- Search works.
+- The app is fully translated into 19 languages, with right-to-left layout for Arabic, Hebrew and Farsi.
+- The Home carousel and the movie and TV show pages show the whole backdrop picture.
+- The zoom set on Home now applies to every page.
+- Scrolling is smoother.
+- Several login and Mac playback problems are fixed.
+
+## Home page
+
+- **Carousel:** it has a new layout that matches the NexusM server.
+  - The whole picture shows, and its edge fades into a dark, blurred copy of itself.
+  - It shows up to 30 Continue Watching titles and changes every 5 seconds.
+  - Resume plays the title. Details opens its page.
+  - It shows a progress bar and the time left.
+  - If nothing is in progress, it shows the 20 latest additions.
+- **Top bar:** it now sits above the carousel, so it no longer covers the picture.
+- **Progress:** the carousel and the Continue Watching row update when you return to Home.
+
+## Browsing
+
+- **Top Rated:** it now checks the whole library and shows titles rated 7.0 or higher. Each TV show appears once.
+- **Lucky Dip:** it now opens one random movie or TV show.
+- **Browse by Genre:** each genre has its own heading and row. Each title appears once, under its first genre.
+- **Browse by Decade:** each TV show appears once.
+- **New Additions:** each TV show appears once. Click it to see all its episodes.
+
+## Search
+
+- The Search button had no action. It now opens a search page with results as you type.
+- It finds movies, TV shows, anime, documentaries, actors, artists, albums, songs, music videos and ebooks.
+- Your last search is still there when you open Search again.
+
+## Movie, TV show and documentary pages
+
+- The whole backdrop picture shows, with nothing cut off.
+- Text is brighter, and larger on the TV show and documentary pages.
+- The Home button no longer covers the picture.
+
+## Zoom
+
+- Every page now follows the zoom set on Home, including Settings, Search, albums, playlists, ebooks and offline pages.
+- The lyrics, "Add to playlist" and equalizer pop-ups follow it too.
+
+## Speed and scrolling
+
+- Graphics memory for images was raised from about 28 MB to 256 MB.
+- Pictures are shrunk to the size they are shown at.
+- The picture cache is limited to 384 MB.
+- The carousel pauses when it is out of view.
+- Mouse wheel scrolling was rewritten. It no longer jumps after you drag the scrollbar or click a letter in the A-Z list.
+
+## Music player
+
+- The rating button shows one clear star instead of five tiny ones.
+- The progress bar uses the theme color.
+- **Lyrics:** if the server has none, the app searches lrclib.net by itself. It saves what it finds to the server.
+- Lyrics can be selected and copied.
+
+## Ebooks and comics (new)
+
+- **In-app reader:** it uses Foliate and pdf.js, like the Web UI.
+- **Book formats:** EPUB, KEPUB, MOBI, AZW, AZW3, FB2, FBZ and PDF.
+- **Comic formats:** CBZ, CBR and CB7 (CB7 is new).
+- **Book tools:** contents, bookmarks, highlights, notes, themes, fonts, text size, line spacing and margins.
+- **PDF tools:** the pdf.js toolbar and dark pages.
+- **Online:** your place, notes and reading settings are saved on the server and shared with the Web UI.
+- **Download:** there is a button on the ebook page and in the comic reader. It shows the progress and where the file was saved.
+- **Offline mode:** books and comics open inside the app. Your place is saved on that computer, and so are book notes and settings.
+- **Open in another app:** it no longer fails when a download takes more than 10 seconds.
+
+## Languages
+
+- All 19 languages are fully translated: English, French, German, Spanish, Portuguese, Italian, Dutch, Swedish, Polish, Russian, Turkish, Chinese, Japanese, Korean, Indonesian, Hindi, Arabic, Hebrew and Farsi.
+- **Right-to-left layout:** it turns on by itself for Arabic, Hebrew and Farsi. Video, pictures and play controls are not flipped.
+- Changing the language updates the app right away, with no restart.
+
+## macOS
+
+- **Music:** the end of a song could be reported several times, which could skip songs. This is fixed.
+- **Full screen:** controls now hide after 5 seconds and come back when you move the mouse.
+- **MKV with AV1 video:** if the Mac cannot open it, the app asks the server to convert it.
+- **OGG and Opus songs, and HQ/MQ/LQ quality:** the app now asks for MP3, because the Mac player cannot handle the end of OGG and Opus files.
+- **Errors:** a message now appears when a file cannot be played.
+- **Network permission:** the app contacts the network when it opens, so macOS can ask for permission right away. If access is blocked, the app explains which setting to turn on.
+- **Settings:** they are now saved in `~/Library/Application Support/NexusM`.
+
+## Linux
+
+- `install-libmpv.sh` now installs three packages: `libmpv` (video and music), WebKitGTK 4.1 (ebooks) and `libsecret-tools` (staying signed in).
+- It installs only what is missing, keeps going if one package fails, and says what works at the end.
+- Alpine Linux was removed from the script, because this build is not made for it.
+- The app file in the download is now marked as runnable.
+
+## Known limits
+
+- **macOS:** the equalizer, subtitles picked in the app and offline MKV files do not work.
+- **macOS:** the app is not approved by Apple yet, so users must click **Open Anyway** in **System Settings > Privacy & Security**.
+- **Windows:** the app has no paid certificate, so Windows may show a warning.
+- **Windows:** the ebook reader needs Microsoft Edge WebView2, which is normally already on Windows 11.
+- **Search:** movies and shows cannot be found by genre or description.
