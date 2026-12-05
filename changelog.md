@@ -1,5 +1,36 @@
 # NexusM Desktop Client Changelog
 
+# NexusM Desktop 0.91
+
+Release date: 5 December 2026. Windows, Linux and macOS.
+
+## New features
+
+- **Downloads:** download movies, episodes, songs and music videos to your computer. Downloads keep running in the background, with a small progress panel in the corner.
+- **More (⋯) menu** on detail pages, with the same entries as the NexusM web UI: edit or refresh metadata, import and export NFO, watch trailer, change the media type, download a whole season, remove from library and delete files. Editing and deleting are for admins only.
+- **Metadata editor:** edit titles, year, genres, cast, ratings, overview and more, change the poster, and find the right title on TMDB (or Tenrai for anime).
+- **Episode pages:** episodes now open their own page with Play, Download and more, instead of playing straight away.
+- **Subtitles on macOS:** subtitles now show in the macOS video player, using your subtitle size, colour, background and outline settings.
+- **More subtitles:** subtitles uploaded through the web UI now appear in the subtitle list.
+- **Default subtitle language:** your preferred subtitle language from Settings is switched on automatically when a video starts. All other available languages stay in the list.
+- **Debian package:** a new .deb package for Debian, Ubuntu and Linux Mint. It adds a menu entry and installs the needed libraries automatically.
+
+## UI changes
+
+- **Movie, TV show, documentary and anime pages:** new design matching the web UI, with a full backdrop, quality badges, genre pills, crew photos, a media info bar and an audio track picker. Series pages show season and episode counts, library completeness and the next episode to watch.
+- **Home carousel:** year, running time, rating and quality now show as badges under the title.
+- **Video, music video, Internet TV and downloaded video players:** new look with line icons, round buttons, a large play button in your theme colour and a thinner seek bar.
+- **Downloaded videos:** new back 10 s and forward 30 s buttons.
+- **Music player:** same new look, with a round close button and the album or playlist name at the top.
+- **Emerald theme:** button text on green is now black for better readability.
+
+## Bug fixes
+
+- **Linux:** videos, music and Internet TV channels could stop playing after the first one on systems using a comma as decimal separator (Belgian, German, French and similar regional settings).
+- **Downloaded videos:** videos of an hour or more showed the wrong length (a 1:29:24 film showed as 29:24).
+
+-----------------------------------
+
 - **Version:** 0.9.0 (previous release: 0.8.0)
 - **Work done:** 2 and 3 December 2026
 - **Platforms:** Windows, Linux, macOS
