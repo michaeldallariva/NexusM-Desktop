@@ -1,5 +1,48 @@
 # NexusM Desktop Client Changelog
 
+# NexusM Desktop 0.92 (In progress)
+
+Release date: 19 December 2026. Windows, Linux and macOS.
+
+## New features
+
+- **Audiobooks:** browse, search and listen to your audiobooks. The home page has an Audiobooks section, sorted by recent, title, author or category, and a Continue Listening row that resumes where you stopped.
+- **Audiobook pages:** cover, author, narrator, series, description, progress, bookmarks and chapters, with Play or Resume, Start over, favourite and download.
+- **Audiobook player:** skip back and forward, previous and next chapter, speed from 0.5x to 3x, sleep timer (minutes or end of chapter), bookmarks with titles and notes, and the next book in the series when one ends. Books made of several files play as one book. Your place and speed are saved on the server.
+- **Original surround sound:** Dolby Digital, Dolby Digital Plus, Dolby Atmos and, on Windows and Linux, DTS and Dolby TrueHD tracks are now played from the original sound instead of being converted to stereo. With two speakers the app mixes the sound down itself.
+- **Dolby Vision:** Dolby Vision videos keep their Dolby Vision data when the computer can play it.
+- **Picture and styled subtitles:** PGS, VobSub, DVB and styled ASS subtitles now work. Windows and Linux draw them directly when the original file is played. Otherwise, and on macOS, the server burns them into the picture.
+- **Google Cast:** send movies, episodes, music videos, songs and audiobooks to Google Cast TVs and speakers from Windows, Linux and macOS, and control them from the app.
+- **AirPlay on macOS:** play on an Apple TV or AirPlay speaker from the video, music and audiobook players. The title, artist, cover and file details show on the Apple TV.
+- **macOS media controls:** songs and audiobooks show in the macOS Now Playing controls, with play, pause, skip and jump.
+- **Picture size:** new button in the video players to fit, zoom, stretch or show the original size. Your choice is remembered.
+- **Video Details:** new information button in all video players. It shows the file details next to live playback details such as resolution, codec, bitrate and buffer.
+
+## UI changes
+
+- **Home page:** the section buttons (Home, Movies, TV Shows, Music, eBooks, Audiobooks, Internet TV) now have coloured icons matching the web UI and the mobile apps.
+- **Music player:** the file type, frequency and bitrate of the song now show in the player.
+- **Top bar:** new line icon for Music.
+- **Settings:** the page now names your system: NexusM Desktop Client for Windows, Linux or macOS.
+- **Translations:** all new texts are available in the app's 19 languages.
+
+## Optimisations
+
+- **Music videos start much faster:** videos with Opus sound now play directly instead of waiting 3 to 8 seconds for a sound conversion.
+- **Less work for the server:** the app now tells the server which video and sound formats the computer can play, so fewer files are converted.
+- **Conversions stop sooner:** changing the audio track or a burned in subtitle now stops the previous conversion on the server.
+
+## Bug fixes
+
+- **Linux:** videos could play with sound but without a picture.
+- **macOS:** a video that had to be started a second time began from the start instead of your saved position.
+- **eBooks:** the list could show in the wrong layout after using the Categories sort.
+- **Arabic, Hebrew and Farsi:** icons were slightly off centre in their buttons.
+
+Dolby Vision and original surround sound on macOS, burned in subtitles and casting of movies and episodes need the latest NexusM server.
+
+-----------------------------------
+
 # NexusM Desktop 0.91
 
 Release date: 5 December 2026. Windows, Linux and macOS.
