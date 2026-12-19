@@ -7,12 +7,21 @@ Release date: (In progress) Windows, Linux and macOS.
 ## New features
 
 - **Audiobooks:** browse, search and listen to your audiobooks. The home page has an Audiobooks section, sorted by recent, title, author or category, and a Continue Listening row that resumes where you stopped.
+- **Music Videos section:** the home page has a Music Videos button after Music. It shows all your music videos in a grid, sorted by recent, title, artist or year, with a shuffle button. A click plays the video and then the next ones in the order shown.
 - **Audiobook pages:** cover, author, narrator, series, description, progress, bookmarks and chapters, with Play or Resume, Start over, favourite and download.
 - **Audiobook player:** skip back and forward, previous and next chapter, speed from 0.5x to 3x, sleep timer (minutes or end of chapter), bookmarks with titles and notes, and the next book in the series when one ends. Books made of several files play as one book. Your place and speed are saved on the server.
+- **Completely new offline section:** offline mode has been rebuilt from the ground up, with a new design that matches the rest of the app. Instead of browsing folder by folder, you get a real media library that works without a server.
+- **Offline media folders:** choose one or more folders on your computer or a network share. The app searches them, subfolders included, and shows each folder with its number of files. Add or remove folders at any time. Your files stay where they are.
+- **Offline library:** your media is arranged for you into Albums, Songs, Artists, Videos, Audiobooks, eBooks, Playlists, Favourites and Folders, with covers and video pictures. The home page shows your newest media and what you have not finished. Search, sort, shuffle and mark favourites. New and changed files are found each time you open it.
+- **Offline playlists:** make your own playlists in offline mode. Create, rename and delete them, pick songs from your library, add whole albums, and change the order. They stay on your computer and are separate from the playlists on the server.
+- **Offline players:** songs play in the full music player with queue, shuffle, repeat, lyrics and equalizer. Audiobooks play with chapters, speed, sleep timer and bookmarks, and books made of several files play as one. Videos and audiobooks continue where you stopped.
+- **Offline video player:** choose the sound track and the subtitles of a downloaded video, also from subtitle files beside it. The controls fade out when the mouse rests, and a double click switches full screen.
+- **MKV, AVI and more on macOS:** MKV, AVI, WebM, WMV, MPEG-TS and other videos now play in offline mode. macOS cannot open these files by itself, so the app now includes its own custom, compact build of FFmpeg 8.1.3, made for Apple silicon and using the hardware video decoding and encoding of the Mac. Nothing needs to be installed.
+- **Subtitle timing:** move the subtitles up to 10 seconds earlier or later when they do not match the voices, in steps of 0.1 or 1 second. You find it in the subtitle menu, online and offline.
 - **Original surround sound:** Dolby Digital, Dolby Digital Plus, Dolby Atmos and, on Windows and Linux, DTS and Dolby TrueHD tracks are now played from the original sound instead of being converted to stereo. With two speakers the app mixes the sound down itself.
 - **Dolby Vision:** Dolby Vision videos keep their Dolby Vision data when the computer can play it.
 - **Picture and styled subtitles:** PGS, VobSub, DVB and styled ASS subtitles now work. Windows and Linux draw them directly when the original file is played. Otherwise, and on macOS, the server burns them into the picture.
-- **Google Cast:** send movies, episodes, music videos, songs and audiobooks to Google Cast TVs and speakers from Windows, Linux and macOS, and control them from the app.
+- **Google Cast:** send movies, episodes, music videos, songs and audiobooks to Google Cast TVs and speakers from Windows, Linux and macOS, and control them from the app. While casting, the volume slider and mute button change the volume of the device.
 - **AirPlay on macOS:** play on an Apple TV or AirPlay speaker from the video, music and audiobook players. The title, artist, cover and file details show on the Apple TV.
 - **macOS media controls:** songs and audiobooks show in the macOS Now Playing controls, with play, pause, skip and jump.
 - **Picture size:** new button in the video players to fit, zoom, stretch or show the original size. Your choice is remembered.
@@ -20,7 +29,9 @@ Release date: (In progress) Windows, Linux and macOS.
 
 ## UI changes
 
-- **Home page:** the section buttons (Home, Movies, TV Shows, Music, eBooks, Audiobooks, Internet TV) now have coloured icons matching the web UI and the mobile apps.
+- **Home page:** the section buttons (Home, Movies, TV Shows, Music, Music Videos, eBooks, Audiobooks, Internet TV) now have coloured icons matching the web UI and the mobile apps. In a narrow window they continue on a second line.
+- **Offline mode:** new layout with a button for each type of media, album, video and book covers in a grid, song lists with artist, album and length, a page for each album, artist and playlist, and a search box in the top bar.
+- **Menu Components:** a media type that is switched off on the server, or that the server has nothing of, no longer shows a button or a row on the home page. A change on the server shows the next time you open Home.
 - **Music player:** the file type, frequency and bitrate of the song now show in the player.
 - **Top bar:** new line icon for Music.
 - **Settings:** the page now names your system: NexusM Desktop Client for Windows, Linux or macOS.
@@ -34,7 +45,9 @@ Release date: (In progress) Windows, Linux and macOS.
 
 ## Bug fixes
 
+- **Screen saver during playback:** the screen no longer turns off, locks or shows the screen saver while a video, music video or song plays. When playback is paused, and with audiobooks, your normal screen settings apply.
 - **Linux:** videos could play with sound but without a picture.
+- **Full screen:** opening a video while the app was full screen dropped the app back to a window.
 - **macOS:** a video that had to be started a second time began from the start instead of your saved position.
 - **eBooks:** the list could show in the wrong layout after using the Categories sort.
 - **Arabic, Hebrew and Farsi:** icons were slightly off centre in their buttons.
