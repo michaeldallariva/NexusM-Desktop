@@ -1,8 +1,49 @@
 # NexusM Desktop Client Changelog
 
+# NexusM Desktop 0.93
+
+Release date: 25 December 2026 for macOS. Windows and Linux to follow.
+
+## New features
+
+- **Favourites:** mark movies and shows with a heart and find them all in Browse.
+- **Ratings:** give movies, shows and episodes 1 to 5 stars.
+- **Seasons:** each season of a show has its own tab. Mark a season or the whole show as watched, or download a season, with one click.
+- **Anime:** its own section next to TV Shows.
+- **Metadata editor:** edit a whole show at once, see wrong values before saving, and open "Find the right title" from the three-dot menu.
+- **Downloads page:** see what is downloading and everything already on this computer, with sizes. Play, delete or retry from there.
+- **One download folder:** downloads are sorted by type in a NexusM folder, or in another folder you choose, and appear in the offline library right away.
+- **TV shows offline:** downloaded episodes are arranged by show and season.
+- **Audiobooks offline:** books made of several files play as one book.
+- **Offline settings:** theme, language, sound, subtitles, artist details and a sleep timer, without a server.
+- **Artist and actor links:** offline artist pages link to Facebook, Instagram, X, TikTok, YouTube and the artist's website. Actor pages now also link to Facebook and X.
+
+## UI changes
+
+- **Top bar:** sections are plain text on a second row under the logo, with simple icons for Search, Browse, Music, Settings and Switch user, as in the other NexusM apps.
+- **Movie and show pages:** new icons for download, watchlist, favourite, rating and watched.
+- **Internet TV:** a page of its own, with larger search and filters, channel logos, picture quality and favourites. Your country, language and place in the list are remembered.
+- **Offline mode:** new layout with tabs for Music, Videos and Books, and Library, Favourites, Playlists, Downloads and Folders at the side. The newest items come first, as pictures or as a list.
+- **Sound and picture labels:** Dolby formats are shown by name.
+- **Settings:** links to nexusm.org and the app privacy policy. Languages are listed by their own names, in alphabetical order.
+- **Translations:** all new texts are available in the app's 19 languages.
+
+## macOS
+
+- **Signed and notarized by Apple:** the app opens without security warnings.
+- **New installer:** the app now comes as a .dmg. Open it and drag NexusM onto Applications.
+
+## Security and privacy
+
+- **Sign-in:** it is only ever sent to your own server, never to Internet TV broadcasters.
+- **Server certificate:** the app remembers your server's certificate and asks before connecting if it changes.
+- **Licences:** the list names every component included in the app.
+
+-----------------------------------
+
 # NexusM Desktop 0.92 (In progress)
 
-Release date: (21-Dec-2026). Windows, Linux and macOS.
+Release date: (In progress) Windows, Linux and macOS.
 
 ## New features
 
@@ -14,6 +55,7 @@ Release date: (21-Dec-2026). Windows, Linux and macOS.
 - **Offline media folders:** choose one or more folders on your computer or a network share. The app searches them, subfolders included, and shows each folder with its number of files. Add or remove folders at any time. Your files stay where they are.
 - **Offline library:** your media is arranged for you into Albums, Songs, Artists, Videos, Audiobooks, eBooks, Playlists, Favourites and Folders, with covers and video pictures. The home page shows your newest media and what you have not finished. Search, sort, shuffle and mark favourites. New and changed files are found each time you open it.
 - **Offline playlists:** make your own playlists in offline mode. Create, rename and delete them, pick songs from your library, add whole albums, and change the order. They stay on your computer and are separate from the playlists on the server.
+- **Artist portraits and details:** the offline Artists section shows real pictures of the artists, and the page of an artist has a short description and a biography in your language. They come from Deezer and Wikipedia and are saved on your computer, so they also show without internet. You can switch this off in Folders.
 - **Offline players:** songs play in the full music player with queue, shuffle, repeat, lyrics and equalizer. Audiobooks play with chapters, speed, sleep timer and bookmarks, and books made of several files play as one. Videos and audiobooks continue where you stopped.
 - **Offline video player:** choose the sound track and the subtitles of a downloaded video, also from subtitle files beside it. The controls fade out when the mouse rests, and a double click switches full screen.
 - **MKV, AVI and more on macOS:** MKV, AVI, WebM, WMV, MPEG-TS and other videos now play in offline mode. macOS cannot open these files by itself, so the app now includes its own custom, compact build of FFmpeg 8.1.3, made for Apple silicon and using the hardware video decoding and encoding of the Mac. Nothing needs to be installed.
@@ -31,6 +73,7 @@ Release date: (21-Dec-2026). Windows, Linux and macOS.
 
 - **Home page:** the section buttons (Home, Movies, TV Shows, Music, Music Videos, eBooks, Audiobooks, Internet TV) now have coloured icons matching the web UI and the mobile apps. In a narrow window they continue on a second line.
 - **Offline mode:** new layout with a button for each type of media, album, video and book covers in a grid, song lists with artist, album and length, a page for each album, artist and playlist, and a search box in the top bar.
+- **Song lists:** new layout, online and offline. Every song shows its cover, artist, file type (FLAC, MP3, AAC...), frequency, bitrate and length. Give a rating by clicking one of the five stars, now also offline.
 - **Menu Components:** a media type that is switched off on the server, or that the server has nothing of, no longer shows a button or a row on the home page. A change on the server shows the next time you open Home.
 - **Music player:** the file type, frequency and bitrate of the song now show in the player.
 - **Top bar:** new line icon for Music.
@@ -49,6 +92,8 @@ Release date: (21-Dec-2026). Windows, Linux and macOS.
 - **Linux:** videos could play with sound but without a picture.
 - **Full screen:** opening a video while the app was full screen dropped the app back to a window.
 - **macOS:** a video that had to be started a second time began from the start instead of your saved position.
+- **Song ratings:** only two of the five stars were visible in album and playlist pages.
+- **Offline artists:** AC/DC was listed as "AC" when the file had older MP3 tags.
 - **eBooks:** the list could show in the wrong layout after using the Categories sort.
 - **Arabic, Hebrew and Farsi:** icons were slightly off centre in their buttons.
 
