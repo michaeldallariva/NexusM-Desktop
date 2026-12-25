@@ -2,7 +2,7 @@
 
 # NexusM Desktop 0.93
 
-Release date: 25 December 2026 for macOS. Windows and Linux to follow.
+Release date: 25 December 2026.
 
 ## New features
 
