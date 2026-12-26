@@ -1,5 +1,32 @@
 # NexusM Desktop Client Changelog
 
+# NexusM Desktop 0.94
+
+Release date: 26 December 2026 for Windows, Linux and macOS.
+
+## New features
+
+- **Open files with NexusM:** video and music files can be opened from the file manager with "Open with", or by double-click when NexusM is chosen as the default app. Several songs play as a queue. When NexusM is already open, it plays them in the same window.
+- **Artist pages:** each artist on your server now has a page with a photo, biography, social media links, albums and all songs, like in the Android app.
+- **Artist details on album pages:** albums show the artist's photo, biography and links. Click the name to open the artist's page.
+- **Artist photos from the internet:** artists without a photo on the server now get one, also in the artists list and in search.
+
+## UI changes
+
+- **Artist details:** the switch in the offline settings is gone. The app always looks for artist pictures and details, and shows nothing when there are none.
+- **Subtitle names:** the subtitle menu shows the language first. A title is added only when it says something useful.
+- **Unwanted subtitles (Windows and Linux):** a movie without subtitles in your preferred language no longer starts with subtitles in another language, unless subtitles are set to Always.
+
+## Fixes
+
+- **Video size with display scaling:** on Linux with display scaling (for example 200%), the picture fills the player again instead of its top left corner.
+- **Picture fills the player:** the video now uses the whole window and sits in the middle, in all players. The controls cover part of it only while they show, and subtitles move above them. In Internet TV the controls now also go away after 5 seconds.
+- **Larger subtitles:** the sizes L and XL are much larger.
+- **Equalizer on macOS:** the equalizer now works for songs. It is no longer shown for videos on the Mac, where it had no effect.
+- **Equalizer on Windows and Linux:** switching it off, or choosing Flat, now works right away while something is playing.
+- **Music sorted by artist:** Artist (A - Z) in the Music section now lists the artists. It showed albums before.
+- **Small screens:** the window always fits the screen, also on small laptops and with display scaling. In the music player, the cover gets smaller on low windows, so the buttons stay visible.
+
 # NexusM Desktop 0.93
 
 Release date: 25 December 2026.
