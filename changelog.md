@@ -1,5 +1,32 @@
 # NexusM Desktop Client Changelog
 
+# NexusM Desktop 0.95
+
+Release date: 28 December 2026 for Windows, Linux and macOS.
+
+## New features
+
+- **RTX Video Super Resolution (Windows only, needs an NVIDIA RTX graphics card):** a new switch in Settings, under Video Playback, makes low-resolution videos sharper on large screens. It is off by default. Super Resolution must also be turned on in the NVIDIA app or NVIDIA Control Panel. It works best on clean, low-resolution video and does little for old or grainy films. The Video Details panel (the i button in the player) shows whether it is active and the size the video is enlarged to.
+- **New login pictures:** the login page now has the same seven background pictures as the web page and the Android app, with a different one each time you return to it.
+- **Skip Intro and Skip Recap:** a button appears while the intro or recap of an episode plays, when the video file marks them.
+- **Chapters:** a new menu in the video player lists the chapters of the video and jumps to the one you pick.
+- **Preview pictures on the seek bar:** pointing at the seek bar shows the time and a small picture of that moment, for movies, TV shows and music videos. The server makes the pictures the first time a video is played, so they can take a while to appear.
+- **Audio sync (Windows and Linux):** plays the sound up to 2 seconds later or earlier when it does not match the picture. In the audio menu of the video player, and also for music videos and downloads.
+- **Online subtitle search:** find and download subtitles from the subtitle menu of the video player. Your server needs an OpenSubtitles or SubDL key in its settings.
+- **More ways to sort music:** the Sort menu of the Music tab now also has Hi-Res / Lossless (best sound quality first), Title (A – Z) and Playlists, like the Android app. The first two list your songs, Playlists shows your own and the automatic playlists.
+- **Record Internet TV:** a Record button in the TV player saves what you watch as a video file, in the quality of the broadcast. The button shows the recording time. Click it again to stop, then choose where to save. It starts in your Downloads folder, with the channel, date and time as the file name. Changing the channel or closing the player also stops the recording and asks. If you close the app, the clip goes to Downloads by itself. Windows and Linux save MKV files, macOS saves MP4.
+- **New icons:** the Music menu has a clearer shuffle icon and the music video icon of the web page.
+
+## UI changes
+
+- **Home page:** the size buttons next to the logo no longer have the "UI size" text. The percentage stays.
+- **Small windows:** the buttons of the video player get smaller instead of being cut off.
+
+## Bug fixes
+
+- **Google Cast:** the TV now shows NexusM instead of "Default Media Receiver" when you cast from the app.
+
+
 # NexusM Desktop 0.94
 
 Release date: 26 December 2026 for Windows, Linux and macOS.
