@@ -1,5 +1,49 @@
 # NexusM Desktop Client Changelog
 
+# NexusM Desktop 0.96
+
+Release date: 01-Jan-2026
+
+## New features
+
+- **Connects by itself:** the app now connects to your last server when it starts, and you only choose your profile. If the server does not answer within 5 seconds, or you press Cancel, you get the list of servers.
+- **Music player skins:** the palette button at the top right changes the look of the music player: night drive, green LCD screen, frequency bars, a spinning record with the cover on it, a fireplace with a living fire, where the buttons fade away after 6 seconds and only the name of the song stays, a flight over the earth with a waving red cape, a jukebox, a canyon with a waterfall, a solar eclipse, a waterfall in the moonlight, a hip-hop portrait, or a rugged music player. On the jukebox the labels show your songs, a click on one plays it, and the record is changed for each new song. The rugged player is worked on the device itself: keys that sink in, a volume knob to turn, and a display with the frequencies, the queue, the lyrics in time with the song, the equalizer and your playlists. Without a graphics chip, the cape, the jukebox and the three landscapes are still pictures. The app remembers your choice, and it also works for the songs on your computer.
+- **Subtitle style in the player:** the subtitle menu now has a Subtitle style page, as in the Android app. Change the size, position, colour, background and edge of the subtitles while you watch and see the result at once. Your choice is kept for every video, online and offline. These options are no longer on the Settings page.
+- **Documentaries:** the home page has a Documentaries button next to TV Shows when your server has documentaries, with the same sorting as the other sections.
+- **Six more languages:** Romanian, Ukrainian, Vietnamese, Thai, Brazilian Portuguese and Traditional Chinese. The app now has 25 languages, the same as the Android app. Romanian, Vietnamese and Thai can also be chosen as the preferred sound and subtitle language.
+- **Manage Internet TV channels:** administrators can add, edit and delete channels in the app, including the logo. The + button next to the filters adds one; the three dots below a channel, or a right click, edit or delete it.
+
+## UI changes
+
+- **Home banner:** now features the latest movies, TV shows and documentaries in turn, as in the mobile and TV apps. What you are watching stays in the Continue Watching row right below it. The banner is now only on the home page: Movies, TV Shows, Music and the other sections start with their own content.
+- **Glass menu bars:** the sections and the icons at the top of the home page now sit in semi-transparent rounded bars, as in the mobile and TV apps, with the colours of the banner showing through.
+- **Internet TV tiles:** each channel now sits on a background in the colours of its logo, as in the Android app. The heart is below the tile, so nothing covers the logo, and channels without a logo show their name.
+- **Signing out:** the last icon at the top of the home page now says what it does and asks before it signs you out.
+- **Settings:** a new page with a menu on the left. The settings are grouped into sections such as Appearance, Video Playback, Subtitles, Server and About, in the colours of your theme. In small windows the menu shows only its icons.
+- **Banner rests:** the home banner stops changing after 3 minutes without mouse, touch or keyboard, so the app does no needless work when nobody is there. It goes on as soon as you are back.
+- **Subtitle menu:** a new look in the video player and for downloads. The chosen subtitle is highlighted in white, and each one shows where it comes from and its format, such as SRT, ASS or PGS.
+- **Audio track menu:** the same new look as the subtitle menu. The track you hear is highlighted in white, and each one shows its channels and format, such as Dolby Digital.
+- **One look for all menus:** picture size, casting, chapters, volume, playlists, lyrics, rating, audiobook speed and sleep timer, the menus of the home page and the three-dot menus now match. The sort menu also shows which order is in use.
+- **Preview pictures when skipping:** the 10 seconds back and 30 seconds forward buttons now also show a small picture of the place the video goes to.
+- **Preview pictures being made:** while the server is still making the pictures of a video, the seek bar shows that they are on their way. They appear by themselves as soon as they are ready.
+
+## Bug fixes
+
+- **Subtitle background (Windows and Linux):** the Background setting had no visible effect. Semi and Opaque now draw a box behind the text; choose None if you do not want one.
+- **Mac:** the music could go silent while the seek bar went on, until the app was restarted. Fixed.
+- **Black picture with VP9 videos (macOS only):** videos in the VP9 format, such as some music videos, played with sound but without a picture.
+- **Section buttons:** clicking Movies, TV Shows or another section no longer makes the whole row of buttons blink, and you can already click the next one while a section is loading. The same goes for the sort menu, the hearts in Internet TV and the rating stars.
+- **Separate player window (Linux with Wayland, such as KDE Plasma on Debian 13 and newer):** movies and Internet TV could open in a window of their own that did not close properly, and songs in what looked like another music player. Everything now plays inside NexusM.
+- **Installing on Debian 14 (Linux):** the .deb package now accepts the newer ICU library (libicu78).
+- **Keep me signed in (Linux with KDE):** the login is now kept in KWallet, which is already open when you sign in to KDE. Other desktops and logins that are already saved work as before. To check a computer: `/opt/nexusm-desktop/NexusM.Desktop.App --test-login-storage`.
+- **Sound but no picture (Linux without graphics acceleration, such as virtual machines):** videos now have a picture there too.
+- **Keep me signed in:** when the computer cannot save your login, the app now says so and why, instead of only asking for your PIN again the next time.
+- **Casting a song that is over:** it now starts from the beginning on the TV instead of at its last second, and the play button starts it again after the end, on the TV and in the app.
+- **TVs that ask before casting, such as LG:** the app now leaves you a minute to accept on the TV, and shows a message when the TV cannot play something.
+- **French:** eBooks are now called Livres.
+- **Romanian sound and subtitles:** in some files they were taken for Russian.
+
+
 # NexusM Desktop 0.95
 
 Release date: 28 December 2026 for Windows, Linux and macOS.
