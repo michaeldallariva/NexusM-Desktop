@@ -2,7 +2,7 @@
 
 # NexusM Desktop 0.96
 
-Release date: 01-Jan-2026
+Release date: 01-Jan-2027
 
 ## New features
 
