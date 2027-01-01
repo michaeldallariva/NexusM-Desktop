@@ -2,6 +2,14 @@
 
 The desktop client for [NexusM](https://nexusm.org), the self-hosted media server. Browse and play your NexusM library on Windows, Linux and macOS: movies, TV shows, anime, documentaries, music, music videos, audiobooks, ebooks and Internet TV.
 
+<img width="1639" height="960" alt="Screenshot 2027-01-01 190456" src="https://github.com/user-attachments/assets/65e87f78-567f-4375-a824-dbcb47fb32a7" />
+<img width="1489" height="655" alt="Screenshot 2027-01-01 190406" src="https://github.com/user-attachments/assets/d57597f2-e38f-4995-b487-f86d64a65469" />
+<img width="1776" height="994" alt="Screenshot 2027-01-01 190329" src="https://github.com/user-attachments/assets/e25b316d-ce79-4567-9137-dd809788f8c3" />
+<img width="1755" height="977" alt="Screenshot 2027-01-01 190201" src="https://github.com/user-attachments/assets/fbc7c392-0036-4793-bc92-df0c94fc2409" />
+<img width="1625" height="952" alt="Screenshot 2027-01-01 190714" src="https://github.com/user-attachments/assets/e4bb9b33-9830-49ac-b5b0-c08dcaf571a9" />
+<img width="1646" height="950" alt="Screenshot 2027-01-01 190629" src="https://github.com/user-attachments/assets/5a99eb31-b1ee-436a-934e-b19e5b7820c4" />
+<img width="1619" height="956" alt="Screenshot 2027-01-01 190557" src="https://github.com/user-attachments/assets/acf8f5be-7efe-4eb0-b4d7-b4f2cb93ba8a" />
+
 ## Features
 
 ### Video
